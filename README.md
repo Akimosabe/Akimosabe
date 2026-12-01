@@ -12,8 +12,8 @@
 ## 🧠 About Me
 QA Engineer with **3+ years** of experience testing web, mobile and industrial automation software.
 
-- 🏭 Currently testing an **engineering IDE for Distributed Control Systems (DCS)** — function block programming, project configuration and integration with physical **PLC** hardware
-- 🚗 Previously tested a **carpooling platform** on web and Android — online payments, route and fare logic, pixel-level UI against Figma, rail ticketing against third-party requirements
+- 🏭 Currently testing an **engineering IDE for Distributed Control Systems (DCS)**: function block programming, project configuration and integration with physical **PLC** hardware
+- 🚗 Previously tested a **carpooling platform** on web and Android: online payments, route and fare logic, pixel-level UI against Figma, rail ticketing against third-party requirements
 - 📝 Clear test documentation and bug reports; close work with developers to get issues reproduced and fixed
 
 ---
