@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0072FF&center=true&vCenter=true&width=560&lines=QA+Engineer+%F0%9F%94%8D;Industrial+Automation+%C2%B7+DCS+%2F+PLC;API+%26+Integration+Testing;Relocating+to+the+UK" alt="QA Engineer · Industrial Automation · DCS/PLC · API & Integration Testing · Relocating to the UK"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0072FF&center=true&vCenter=true&width=560&lines=REST+API+Testing+%C2%B7+Postman+%C2%B7+DevTools;PLC+%26+DCS+Integration+Testing;Finding+Root+Causes%2C+Not+Just+Bugs;3%2B+Years+in+QA+%C2%B7+Web+%C2%B7+Desktop+%C2%B7+Mobile" alt="REST API Testing · PLC & DCS Integration Testing · Finding Root Causes, Not Just Bugs · 3+ Years in QA"/>
 </p>
 
 ---
@@ -20,22 +20,26 @@ QA Engineer with **3+ years** of experience testing web, mobile and industrial a
 
 ## 🧰 Tech Stack & Tools
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
-  <img src="https://img.shields.io/badge/Chrome_DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome DevTools"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse"/>
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
-  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron"/>
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" alt="Android Studio"/>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
-  <img src="https://img.shields.io/badge/Redmine-B32024?style=for-the-badge&logo=redmine&logoColor=white" alt="Redmine"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/postman/FF6C37" width="40" height="40" alt="Postman"/><br/><sub><b>Postman</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/swagger/85EA2D" width="40" height="40" alt="Swagger"/><br/><sub><b>Swagger</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="40" height="40" alt="DevTools"/><br/><sub><b>DevTools</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="40" height="40" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/clickhouse/FFCC01" width="40" height="40" alt="ClickHouse"/><br/><sub><b>ClickHouse</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/apachekafka/808080" width="40" height="40" alt="Kafka"/><br/><sub><b>Kafka</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/dbeaver/9C7A5B" width="40" height="40" alt="DBeaver"/><br/><sub><b>DBeaver</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/linux/FCC624" width="40" height="40" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/electron/47848F" width="40" height="40" alt="Electron"/><br/><sub><b>Electron</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/androidstudio/3DDC84" width="40" height="40" alt="Android Studio"/><br/><sub><b>Android</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/jira/0052CC" width="40" height="40" alt="Jira"/><br/><sub><b>Jira</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/redmine/B32024" width="40" height="40" alt="Redmine"/><br/><sub><b>Redmine</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/git/F05032" width="40" height="40" alt="Git"/><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/figma/F24E1E" width="40" height="40" alt="Figma"/><br/><sub><b>Figma</b></sub></td>
+  </tr>
+</table>
 
 ---
 
