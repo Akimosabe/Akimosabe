@@ -1,11 +1,10 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a8edea,100:fed6e3&height=140&text=Akim%20Bogdanov%20%F0%9F%94%8D%20QA%20Engineer&fontAlign=50&fontAlignY=40&fontSize=32&fontColor=1f2d3d&fontFamily=Segoe%20UI&animation=fadeIn" alt="Akim Bogdanov Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=180&section=header&text=Akim%20Bogdanov&fontSize=48&fontColor=ffffff&fontAlignY=35&animation=fadeIn" alt="Akim Bogdanov Header"/>
 </p>
 
 <p align="center">
-  <b>QA Engineer · Industrial Automation Software (DCS/PLC) · Functional, API & Integration Testing</b><br/>
-  📍 Relocating to the United Kingdom
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0072FF&center=true&vCenter=true&width=560&lines=QA+Engineer+%F0%9F%94%8D;Industrial+Automation+%C2%B7+DCS+%2F+PLC;API+%26+Integration+Testing;Relocating+to+the+UK" alt="QA Engineer · Industrial Automation · DCS/PLC · API & Integration Testing · Relocating to the UK"/>
 </p>
 
 ---
@@ -90,5 +89,5 @@ QA Engineer with **3+ years** of experience testing web, mobile and industrial a
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a8edea,100:fed6e3&height=100&section=footer&animation=fadeIn" alt="footer banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=100&section=footer&animation=fadeIn" alt="footer banner"/>
 </p>
