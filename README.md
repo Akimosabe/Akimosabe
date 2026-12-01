@@ -56,16 +56,20 @@ QA Engineer with **3+ years** of experience testing web, mobile and industrial a
 ---
 
 ## 💼 Experience
-| Role | Company | Period |
-|---|---|---|
-| QA Engineer — industrial automation software (DCS/PLC) | Reglab | Mar 2026 – present |
-| QA Engineer — carpooling platform with bus & rail tickets (web, Android) | CONTENT LLC | Mar 2023 – Mar 2026 |
-| Senior Specialist — retail banking | MTS Bank | Nov 2019 – Feb 2023 |
+
+**QA Engineer** · Reglab  
+<sub>Mar 2026 - present · Industrial automation software (DCS/PLC)</sub>
+
+**QA Engineer** · CONTENT LLC  
+<sub>Mar 2023 - Mar 2026 · Carpooling platform with bus & rail tickets (web, Android)</sub>
+
+**Senior Specialist** · MTS Bank  
+<sub>Nov 2019 - Feb 2023 · Retail banking</sub>
 
 ---
 
 ## 🎓 Education & Certificates
-🎓 **Ural Federal University (UrFU)** — *BSc, Applied Informatics (2021–2026)*
+🎓 **Ural Federal University (UrFU)**, *BSc in Applied Informatics (2021-2026)*
 
 > 📜 **Certificates**
 >
@@ -76,7 +80,7 @@ QA Engineer with **3+ years** of experience testing web, mobile and industrial a
 ---
 
 ## 🌍 Languages
-🇷🇺 Russian — native · 🇬🇧 English — professional working proficiency
+🇷🇺 Russian (native) · 🇬🇧 English (professional working proficiency)
 
 ---
 
